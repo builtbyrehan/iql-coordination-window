@@ -1,0 +1,44 @@
+[
+  {
+    "penalty": 0.0,
+    "success_mean": 0.0,
+    "success_std": 0.0,
+    "timeout_mean": 0.0,
+    "solo_mean": 100.0
+  },
+  {
+    "penalty": -1.0,
+    "success_mean": 0.22199999999999998,
+    "success_std": 0.08376156636548769,
+    "timeout_mean": 0.0,
+    "solo_mean": 77.8
+  },
+  {
+    "penalty": -2.0,
+    "success_mean": 0.8770000000000001,
+    "success_std": 0.04817675788178364,
+    "timeout_mean": 0.0,
+    "solo_mean": 12.3
+  },
+  {
+    "penalty": -5.0,
+    "success_mean": 0.898,
+    "success_std": 0.02821347195933176,
+    "timeout_mean": 0.0,
+    "solo_mean": 10.2
+  },
+  {
+    "penalty": -10.0,
+    "success_mean": 0.10800000000000001,
+    "success_std": 0.25910615585122637,
+    "timeout_mean": 63.7,
+    "solo_mean": 25.5
+  },
+  {
+    "penalty": -20.0,
+    "success_mean": 0.0,
+    "success_std": 0.0,
+    "timeout_mean": 83.4,
+    "solo_mean": 16.6
+  }
+]

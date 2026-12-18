@@ -1,0 +1,4 @@
+group,success_mean,success_std,return_mean,return_std,success_n,solo_n,timeout_n,avg_len
+A,0.11,0.27,-156.11,53.6,10.8,25.5,63.7,155.0
+B,0.22,0.09,-19.9,4.21,22.2,77.8,0.0,22.34
+C,0.98,0.02,-1.83,2.35,97.7,2.3,0.0,12.37
